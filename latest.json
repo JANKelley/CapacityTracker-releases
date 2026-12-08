@@ -1,0 +1,14 @@
+{
+  "version": "0.4.2",
+  "pub_date": "2026-12-08T14:27:58Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTzlvV01XZElaMC81SlpjVTFVZUdDK2xDMHZYeFIzZXc0Y092OFRKdnorVFJBWWdNOW5iUzUvd1VTZTl3Z2tvbDdZMHEvUkE3UFFCUjNqQUhtd0NpUnRLdmVVSmVIMkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQwMDQ3CWZpbGU6Q2FwYWNpdHkgVHJhY2tlci5hcHAudGFyLmd6CXZlcnNpb246MC40LjIKakVuT2tJblRpcDVGTS9TMjZvcnNGUU9hZWNHcUxRd3lMa2VJaGJOcmlDR0RrS0xCNkRPMkdhMkpDa2hyVE1ibEl0czJycDNZY3NQQTU1TnBkdkE1RHc9PQo=",
+      "url": "https://raw.githubusercontent.com/JANKelley/CapacityTracker-releases/main/CapacityTracker-0.4.2.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTzlvV01XZElaMC81SlpjVTFVZUdDK2xDMHZYeFIzZXc0Y092OFRKdnorVFJBWWdNOW5iUzUvd1VTZTl3Z2tvbDdZMHEvUkE3UFFCUjNqQUhtd0NpUnRLdmVVSmVIMkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQwMDQ3CWZpbGU6Q2FwYWNpdHkgVHJhY2tlci5hcHAudGFyLmd6CXZlcnNpb246MC40LjIKakVuT2tJblRpcDVGTS9TMjZvcnNGUU9hZWNHcUxRd3lMa2VJaGJOcmlDR0RrS0xCNkRPMkdhMkpDa2hyVE1ibEl0czJycDNZY3NQQTU1TnBkdkE1RHc9PQo=",
+      "url": "https://raw.githubusercontent.com/JANKelley/CapacityTracker-releases/main/CapacityTracker-0.4.2.app.tar.gz"
+    }
+  }
+}
